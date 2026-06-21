@@ -1,0 +1,22 @@
+SUAS FOTOS NO CARROSSEL
+=========================
+
+As 9 fotos que você enviou já estão organizadas aqui dentro de images/
+como foto1.jpeg até foto9.jpeg, e o carrossel na página já está
+mostrando todas elas, trocando automaticamente a cada 4 segundos.
+
+Como usar o carrossel no site:
+- Passa o mouse por cima → pausa a troca automática
+- Tira o mouse → volta a trocar sozinho
+- Tem setas (‹ ›) para navegar manualmente
+- Tem bolinhas (dots) embaixo para ir direto numa foto
+- No celular, dá pra arrastar o dedo (swipe) para o lado
+
+Quer trocar a ordem das fotos ou adicionar mais?
+- Para reordenar: no index.html, procure por "carouselTrack" e mude
+  a ordem dos blocos <div class="carousel-slide">...</div>
+- Para adicionar uma foto nova: coloque o arquivo aqui em images/
+  (ex: foto10.jpeg) e copie um bloco de slide no index.html, trocando
+  o nome do arquivo no src.
+- Para mudar a velocidade da troca automática: no script.js, procure
+  por "AUTOPLAY_DELAY" (está em milissegundos, 4000 = 4 segundos).
