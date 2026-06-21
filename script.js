@@ -1,6 +1,6 @@
 // Contador de dias dinâmico a partir da data de início do namoro
 // 👉 Troque a data abaixo pela data real de vocês
-const startDate = new Date('2025-06-20T00:00:00');
+const startDate = new Date('2025-06-21T00:00:00');
 const today = new Date();
 const diffDays = Math.max(1, Math.floor((today - startDate) / (1000 * 60 * 60 * 24)));
 const counterEl = document.getElementById('dayCount');
